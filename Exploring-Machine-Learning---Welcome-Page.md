@@ -8,7 +8,15 @@ Initial few days i am going to spend on Training some basic models on different 
 
 Steps i plan to follow for this:
 1. Read a dataset.
-2. Understand the dataset by visualizing the variation in the 
+2. Understand the dataset by visualizing the relationship of features wrt to the targte variable
+3. If a classification problem, check the distribution of classes in the dataset
+4. Clean the data, find the outliers in the data, handle missing data, encode the categorical data
+5. Use sklearn to split the dataset into train and testing sets
+6. Do feature scaling if required
+7. User grid search combined with cross validation to train the model and its hyper paramters
+8. Apply appropriate scoring function to score the models
+9. Plot complexity graphs, bias-variance trade off graphs to visualise the performance of the models
+10. Use the model  to give the final prediction and accuracy on the test dataset. 
 
 **PART 2:**
 
