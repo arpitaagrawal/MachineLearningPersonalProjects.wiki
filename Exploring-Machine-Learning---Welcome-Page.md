@@ -6,7 +6,9 @@ This project has been created in order to get more comfortable with Machine lear
 
 Initial few days i am going to spend on Training some basic models on different data sets. Getting my hands dirty on python programming, pandas, numpy, sklearn library.
 
-Steps i plan to follow
+Steps i plan to follow for this:
+1. Read a dataset.
+2. Understand the dataset by visualizing the variation in the 
 
 **PART 2:**
 
