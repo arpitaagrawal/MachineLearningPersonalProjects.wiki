@@ -2,7 +2,7 @@ Welcome to the MachineLearningPersonalProjects wiki!
 
 This project has been created in order to get more comfortable with Machine learning. Starting today, for the next 90 days i will be documenting all my learnings/ pushing all my projects in machine learning in this repository.
 
-**PART 1: **
+**PART 1:**
 
 Initial few days i am going to spend on Training some basic models on different data sets. Getting my hands dirty on python programming, pandas, numpy, sklearn library.
 
